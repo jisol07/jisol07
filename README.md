@@ -2,8 +2,7 @@
 
 ### 🌱 About Me
 - 🎓 SKKU Computer Science & Engineering
-- 🤖 관심 분야: AI / Machine Learning
-- 📝 배우고 기록하는 걸 좋아합니다
+- 🤖 관심 분야: Data Science / AI
 
 ### 🛠️ Tech Stack
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
